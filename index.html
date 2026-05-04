@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The World of Bae Suzy - Fan Website</title>
+    <meta name="description" content="A beautiful fan website dedicated to Bae Suzy, featuring her biography, gallery, projects, and more.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <div class="navbar-left">
+                <div class="navbar-logo">
+                    <a href="#home">SZ</a>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+            <div class="navbar-right">
+                <button id="darkModeToggle" class="dark-mode-toggle" aria-label="Toggle dark mode">
+                    <span class="toggle-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Carousel -->
+    <section class="hero" id="home">
+        <div class="hero-carousel" id="heroCarousel">
+            <div class="carousel-slide active">
+                <img src="assets/images/bg1.jpg" alt="Bae Suzy Hero Image 1">
+            </div>
+            <div class="carousel-slide">
+                <img src="assets/images/bg2.jpg" alt="Bae Suzy Hero Image 2">
+            </div>
+            <div class="carousel-slide">
+                <img src="assets/images/bg3.jpg" alt="Bae Suzy Hero Image 3">
+            </div>
+            <div class="carousel-slide">
+                <img src="assets/images/bg4.jpg" alt="Bae Suzy Hero Image 4">
+            </div>
+            <div class="carousel-slide">
+                <img src="assets/images/bg5.jpg" alt="Bae Suzy Hero Image 5">
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>The World of Bae Suzy</h1>
+            <p>A dynamic fan website powered by love and dedication.</p>
+        </div>
+        <button class="carousel-control prev" id="prevBtn" onclick="changeSlide(-1)">❮</button>
+        <button class="carousel-control next" id="nextBtn" onclick="changeSlide(1)">❯</button>
+        <div class="carousel-indicators" id="indicators">
+            <span class="indicator active" onclick="goToSlide(0)"></span>
+            <span class="indicator" onclick="goToSlide(1)"></span>
+            <span class="indicator" onclick="goToSlide(2)"></span>
+            <span class="indicator" onclick="goToSlide(3)"></span>
+            <span class="indicator" onclick="goToSlide(4)"></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <h2>About Bae Suzy</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3>Early Life</h3>
+                    <p>Born on October 10, 1994, Bae Suzy is a South Korean actress and singer who rose to fame as a member of the girl group Miss A.</p>
+                </div>
+                <div class="about-card">
+                    <h3>Career</h3>
+                    <p>With a career spanning over a decade, Suzy has starred in numerous blockbuster dramas and films, establishing herself as one of Korea's most beloved entertainers.</p>
+                </div>
+                <div class="about-card">
+                    <h3>Achievements</h3>
+                    <p>She has won multiple prestigious awards including the Baeksang Arts Awards, KBS Drama Awards, and many international recognitions for her outstanding performances.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery-section" id="gallery">
+        <div class="container">
+            <h2>Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-card" onclick="openGallery(this)">
+                    <div class="gallery-image-container">
+                        <img src="assets/images/gallery1.jpg" alt="Gallery image 1">
+                        <div class="gallery-overlay">
+                            <span>View</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-card" onclick="openGallery(this)">
+                    <div class="gallery-image-container">
+                        <img src="assets/images/gallery2.jpg" alt="Gallery image 2">
+                        <div class="gallery-overlay">
+                            <span>View</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-card" onclick="openGallery(this)">
+                    <div class="gallery-image-container">
+                        <img src="assets/images/gallery3.jpg" alt="Gallery image 3">
+                        <div class="gallery-overlay">
+                            <span>View</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-card" onclick="openGallery(this)">
+                    <div class="gallery-image-container">
+                        <img src="assets/images/gallery4.jpg" alt="Gallery image 4">
+                        <div class="gallery-overlay">
+                            <span>View</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-card" onclick="openGallery(this)">
+                    <div class="gallery-image-container">
+                        <img src="assets/images/gallery5.jpg" alt="Gallery image 5">
+                        <div class="gallery-overlay">
+                            <span>View</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-card" onclick="openGallery(this)">
+                    <div class="gallery-image-container">
+                        <img src="assets/images/gallery6.jpg" alt="Gallery image 6">
+                        <div class="gallery-overlay">
+                            <span>View</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects-section" id="projects">
+        <div class="container">
+
+            <!-- Music Section -->
+            <div class="music-section">
+                <h3>Music</h3>
+                <div class="music-list">
+                    <div class="music-item">
+                        <div class="music-info">
+                            <h4>Bad Girl Good Girl</h4>
+                            <p>Miss A - Debut Single (2010)</p>
+                        </div>
+                    </div>
+                    <div class="music-item">
+                        <div class="music-info">
+                            <h4>Touch</h4>
+                            <p>Miss A - First Mini Album (2012)</p>
+                        </div>
+                    </div>
+                    <div class="music-item">
+                        <div class="music-info">
+                            <h4>Independent Women</h4>
+                            <p>Miss A - Second Mini Album (2012)</p>
+                        </div>
+                    </div>
+                    <div class="music-item">
+                        <div class="music-info">
+                            <h4>Hush</h4>
+                            <p>Miss A - Third Mini Album (2013)</p>
+                        </div>
+                    </div>
+                    <div class="music-item">
+                        <div class="music-info">
+                            <h4>Only You</h4>
+                            <p>Miss A - First Full Length Album (2013)</p>
+                        </div>
+                    </div>
+                    <div class="music-item">
+                        <div class="music-info">
+                            <h4>Solo Debut</h4>
+                            <p>Yes? No? - First Solo Mini Album (2017)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Achievements Timeline -->
+            <div class="achievements-section">
+                <h3>Achievements</h3>
+                <div class="achievements-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-year">2010</div>
+                        <div class="timeline-content">
+                            <h4>Miss A Debut</h4>
+                            <p>Debuted as a member of Miss A, JYP Entertainment's girl group, immediately gaining international recognition.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2015</div>
+                        <div class="timeline-content">
+                            <h4>Baeksang Arts Award</h4>
+                            <p>Won multiple awards for her acting performances, establishing herself as a top-tier actress in the industry.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2020</div>
+                        <div class="timeline-content">
+                            <h4>International Star</h4>
+                            <p>Became a global icon with recognition in Asia, Europe, and the Americas, expanding her fanbase worldwide.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <h2>Connect with Fans</h2>
+            <div class="fanclub-grid">
+                <div class="fanclub-form">
+                    <h3>Leave a Message</h3>
+                    <form id="messageForm">
+                        <div class="form-group">
+                            <label for="fanName">Your Name</label>
+                            <input type="text" id="fanName" name="name" required placeholder="Your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="fanMessage">Your Message</label>
+                            <textarea id="fanMessage" name="message" rows="5" required placeholder="Share your thoughts..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                    <div id="messageStatus" class="form-message" style="display: none;"></div>
+                </div>
+                <div class="fanclub-messages">
+                    <div class="fanclub-messages-header">
+                        <h3>Fan Messages</h3>
+                        <p class="fanclub-subtitle">See what other fans are saying.</p>
+                    </div>
+                    <div class="messages-list" id="messagesList">
+                        <div class="message-item">
+                            <p class="message-name">Fan123</p>
+                            <p class="message-text">Suzy is absolutely amazing! Her performances are always top-notch.</p>
+                            <p class="message-time">Dec 15, 2024</p>
+                        </div>
+                        <div class="message-item">
+                            <p class="message-name">KDramaLover</p>
+                            <p class="message-text">Can't wait for her next project! She's such an inspiration.</p>
+                            <p class="message-time">Dec 12, 2024</p>
+                        </div>
+                        <div class="message-item">
+                            <p class="message-name">MusicFan</p>
+                            <p class="message-text">Her voice is so beautiful. Miss A forever!</p>
+                            <p class="message-time">Dec 10, 2024</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <section class="section social-section">
+        <div class="container">
+            <h2>Follow on Social Media</h2>
+            <div class="social-links">
+                <a href="https://www.instagram.com/" class="social-link" target="_blank" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zM5.838 12c0-3.403 2.759-6.162 6.162-6.162 3.403 0 6.162 2.759 6.162 6.162 0 3.403-2.759 6.162-6.162 6.162-3.403 0-6.162-2.759-6.162-6.162zm2.889 0c0 1.821 1.472 3.293 3.293 3.293 1.821 0 3.293-1.472 3.293-3.293 0-1.821-1.472-3.293-3.293-3.293-1.821 0-3.293 1.472-3.293 3.293zm8.973-6.365c0 .795.645 1.44 1.44 1.44.795 0 1.44-.645 1.44-1.44-.001-.795-.646-1.44-1.44-1.44-.794 0-1.44.645-1.44 1.44z"/>
+                    </svg>
+                    Instagram
+                </a>
+                <a href="https://www.twitter.com/" class="social-link" target="_blank" aria-label="Twitter">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2s9 5 20 5a9.5 9.5 0 00-9-5.5c4.75 2.25 7-7 7-7a10.6 10.6 0 01-9.5 5M17.6 9.7a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0z"/>
+                    </svg>
+                    Twitter
+                </a>
+                <a href="https://www.facebook.com/" class="social-link" target="_blank" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18 2h-3a6 6 0 00-6 6v3H7v4h2v8h4v-8h3l1-4h-4V8a1 1 0 011-1h3z"/>
+                    </svg>
+                    Facebook
+                </a>
+                <a href="https://www.youtube.com/" class="social-link" target="_blank" aria-label="YouTube">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.54c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.33zM9.75 15.02v-6.14l5.92 3.07-5.92 3.07z"/>
+                    </svg>
+                    YouTube
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Bae Suzy Fan Site. All rights reserved.</p>
+            <p>This is an unofficial fan site. Not affiliated with Bae Suzy or her management.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Gallery Lightbox Modal -->
+    <div id="lightbox" class="lightbox" style="display: none;">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <img class="lightbox-image" src="" alt="">
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTop" class="scroll-top" onclick="scrollToTop()">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
